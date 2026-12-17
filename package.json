@@ -1,0 +1,12 @@
+{
+  "name": "logainer-workspace",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix logainer run dev",
+    "build": "npm --prefix logainer run build",
+    "preview": "npm --prefix logainer run preview",
+    "lint": "npm --prefix logainer run lint",
+    "server": "cd logainer && /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3 backend/run_server.py"
+  }
+}
